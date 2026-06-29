@@ -1,0 +1,23 @@
+# Datos de telemetría (archivo grande, no se sube al repo)
+DAG/jobs/data/telemetria.csv
+
+# Entornos Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+*-checkpoint.py
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales del pipeline
+/tmp/
+*.jsonl
+*.log

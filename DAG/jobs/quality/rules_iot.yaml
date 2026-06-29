@@ -1,0 +1,15 @@
+id_dispositivo: "sensor_aula_01"
+
+rangos_validos:
+  temperatura:
+    min: -10.0
+    max: 50.0
+  humedad:
+    min: 0.0
+    max: 100.0
+  voltaje:
+    min: 0.0
+    max: 5.0
+
+patrones_corruptos:
+  fecha_error_fisico: "99-99"
